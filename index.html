@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Virtual Embed</title>
+    <!-- O código CSS abaixo garante que o iframe preencha toda a página -->
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* Remove barras de rolagem desnecessárias */
+            background-color: #f0f0f0; /* Cor de fundo caso o tour não carregue */
+        }
+        iframe {
+            width: 100vw; /* 100% da largura da viewport */
+            height: 100vh; /* 100% da altura da viewport */
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Seu Iframe original, ajustado para preencher a tela -->
+<iframe 
+    src="https://homologacao.banibconecta.com/site/tour/3575/banib-conecta/2-07-05-2025/autostart" 
+    frameborder="0" 
+    scrolling="no" 
+    allow="xr-spatial-tracking" 
+    allowfullscreen>
+</iframe>
+
+</body>
+</html>
